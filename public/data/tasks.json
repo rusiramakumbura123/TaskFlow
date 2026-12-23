@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Complete ACSD coursework",
+    "description": "Develop the personal task manager application",
+    "category": "University",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2027-01-07"
+  },
+  {
+    "id": 2,
+    "title": "Complete OOP courework",
+    "description": "Develop a Course Enrolment System",
+    "category": "University",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2026-01-04"
+  },
+  {
+    "id": 3,
+    "title": "Wash the car",
+    "description": "Clean the interior and exterior",
+    "category": "Personal",
+    "priority": "Low",
+    "status": "Pending",
+    "dueDate": "2026-12-28"
+  },
+  {
+    "id": 4,
+    "title": "Complete CGTTI M3 project",
+    "description": "Write the project book",
+    "category": "Personal",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2027-03-20"
+  },
+  {
+    "id": 5,
+    "title": "Go to the gym",
+    "description": "Complete the daily workout",
+    "category": "Personal",
+    "priority": "Medium",
+    "status": "Completed",
+    "dueDate": "2026-12-23"
+  },
+  {
+    "id": 6,
+    "title": "Update CV",
+    "description": "Add recent skills and qualifications",
+    "category": "Work",
+    "priority": "Medium",
+    "status": "In Progress",
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": 7,
+    "title": "Organise study materials",
+    "description": "Arrange notes and tutorial documents",
+    "category": "University",
+    "priority": "Low",
+    "status": "Completed",
+    "dueDate": "2026-12-23"
+  },
+  {
+    "id": 8,
+    "title": "Buy groceries",
+    "description": "Purchase essential household items",
+    "category": "Personal",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-12-29"
+  },
+  {
+    "id": 9,
+    "title": "Search for internships",
+    "description": "Explore available internship opportunities",
+    "category": "Work",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2027-05-11"
+  },
+  {
+    "id": 10,
+    "title": "Practise TypeScript",
+    "description": "Complete TypeScript practice exercises",
+    "category": "University",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-12-30"
+  }
+]
