@@ -15,8 +15,10 @@ function Home(){
 
             <p>Organise your tasks and track your progress.</p>
 
-            <Link to="/tasks" className="btn btn-primary">
-                Get Started
+            <Link to="/dashboard" className="btn btn-primary">
+
+                 Get Started
+                 
             </Link>
 
         </section>
