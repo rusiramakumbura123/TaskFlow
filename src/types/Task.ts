@@ -14,3 +14,5 @@ export interface Task{
     status: Status;
     dueDate: string;
 }
+
+export type TaskInput = Omit<Task, "id">;
