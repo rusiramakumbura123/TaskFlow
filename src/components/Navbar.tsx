@@ -25,8 +25,12 @@ function Navbar() {
                         Dashboard
                     </NavLink>
 
-                    <NavLink className="nav-link" to="/tasks">
+                    <NavLink className="nav-link" to="/tasks" end>
                         My Tasks
+                    </NavLink>
+
+                    <NavLink className="nav-link" to="/tasks/add">
+                        Add Task
                     </NavLink>
 
                 </div>

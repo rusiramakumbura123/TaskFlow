@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+import { Plus } from "lucide-react";
 import { useTaskStore } from "../store/taskStore";
 import TaskCard from "../components/TaskCard";
 
@@ -12,7 +14,21 @@ function Tasks() {
     return (
         <section className="container py-5">
 
-            <h1 className="mb-4">My Tasks</h1>
+            <div className="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+
+                <h1 className="mb-0">My Tasks</h1>
+
+                {initialized && !error && (
+                    <Link to="/tasks/add" className="btn btn-primary">
+
+                        <Plus size={20} className="me-1" />
+
+                        Add Task
+
+                    </Link>
+                )}
+
+            </div>
 
             {(loading || (!initialized && !error)) && (
                 <p role="status">Loading tasks...</p>
